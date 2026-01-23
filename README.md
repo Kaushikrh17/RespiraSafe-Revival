@@ -146,3 +146,29 @@ Physical hardware setup and live readings are documented in the project images.
 
 ---
 
+## Applications
+
+- Personal respiratory safety monitoring
+- Smart campus or indoor air monitoring
+- Academic research and demonstrations
+- IoT and edge-computing education
+- Early warning systems for pollution exposure
+
+---
+
+## Intellectual Property Notice
+
+This repository is associated with a **published Indian patent application**.  
+The contents are shared strictly for **academic, educational, and demonstration purposes**.
+
+Any commercial use, deployment, or derivative intellectual property filings should respect the rights of the applicant.
+
+---
+
+## Author and Affiliation
+
+Developed under academic research and innovation activities at  
+**Vellore Institute of Technology (VIT)**
+
+Project Name: **RespiraSafe**
+
