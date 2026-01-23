@@ -146,5 +146,3 @@ Physical hardware setup and live readings are documented in the project images.
 
 ---
 
-## Suggested Repository Structure
-
