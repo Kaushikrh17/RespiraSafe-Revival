@@ -9,7 +9,7 @@
 
 /* ================= PIN CONFIG ================= */
 #define MQ_PIN   34
-#define DHT_PIN  32          // ✅ CHANGED from 32 → 4 (DHT11-safe)
+#define DHT_PIN  32          
 #define DHT_TYPE DHT11
 
 /* ================= MQ135 CONFIG ================= */
