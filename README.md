@@ -5,6 +5,10 @@ RespiraSafe is an ESP32-based real-time environmental monitoring and respiratory
 
 This project is supported by a **published Indian patent application**, and this repository contains the prototype firmware, system logic, and implementation details corresponding to the patented work.
 
+Authors:
+Kaushik R Haran:  Sensor Integration, UI Development, Repository Management
+Soham Amit Khare: Model Development, Deployment and Testing on ESP32 board 
+
 ---
 
 ## Patent Information (Proof of Publication)
